@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /danke/
+
+Host: https://umzugzuerich24.ch
+Sitemap: https://umzugzuerich24.ch/sitemap.xml
